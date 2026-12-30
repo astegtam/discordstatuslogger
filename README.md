@@ -1,6 +1,6 @@
-# Discord Status Logger
+# DiscordUserStatusLogger.py
 
-A small Python project using `discord.py` to log Discord presence statuses to the console.
+A small Python script that logs Discord presence statuses to the console using the `discord.py` library.
 
 This was one of my first coding projects, built to learn how Discord bots work.
 
